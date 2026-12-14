@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>K S EDITZZ Creative Studio – Photo and Video Editing</title>
+<meta name="claude:search" content="K S EDITZZ Creative Studio is a Tamil editing studio offering photo editing, video editing, creative reels, posters and collages at affordable prices. The page shows services, a full rupee price list with combo offers, a filterable grid of styles to order, how ordering works and an order form that opens WhatsApp. Styled like a video editing timeline with a saffron playhead.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500&display=swap">
+<style>
+:root{--bg:#EEF3F5;--ink:#0F2A3A;--mute:#4D6674;--card:#FFFFFF;--line:#C9D8DF;--hot:#E08A00;--c1:#FF6B57;--c2:#2FB898;--c3:#6C7BFF;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F2A3A;--ink:#EEF3F5;--mute:#9DB5C1;--card:#16384B;--line:#25505F;--hot:#FFB400}}
+:root[data-theme="dark"]{--bg:#0F2A3A;--ink:#EEF3F5;--mute:#9DB5C1;--card:#16384B;--line:#25505F;--hot:#FFB400}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 "DM Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","DM Sans",system-ui,sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+header{padding:20px 0;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header b{font:800 18px "Bricolage Grotesque",sans-serif;letter-spacing:.02em}
+header nav a{margin-left:14px;text-decoration:none;color:var(--mute);font-weight:500}
+header nav a:hover{color:var(--ink)}
+.hero{padding:28px 0 40px}
+.hero h1{font-size:clamp(40px,11vw,92px);font-weight:800;max-width:11ch}
+.hero p{max-width:48ch;color:var(--mute);font-size:18px;margin:18px 0 26px}
+.btn{display:inline-block;background:var(--hot);color:#0F2A3A;font-weight:500;padding:12px 22px;border-radius:999px;text-decoration:none;border:0;font:inherit;font-weight:500;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-left:8px}
+.tl{margin-top:44px;position:relative;border-top:1px solid var(--line);padding-top:10px}
+.tl .row{display:flex;gap:6px;margin-bottom:6px;height:26px}
+.tl i{display:block;border-radius:5px;height:100%}
+.play{position:absolute;left:62%;top:0;bottom:0;width:2px;background:var(--hot)}
+.play::before{content:"";position:absolute;top:-1px;left:-6px;border:7px solid transparent;border-top-color:var(--hot)}
+@media (prefers-reduced-motion:no-preference){.play{animation:scrub 3.2s ease-out 1 both}}
+@keyframes scrub{from{left:4%}to{left:62%}}
+section{padding:40px 0}
+h2{font-size:clamp(28px,6vw,44px);font-weight:800;margin-bottom:10px}
+.sub{color:var(--mute);margin:0 0 22px;max-width:56ch}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.svc div{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--c1);border-radius:12px;padding:16px}
+.svc div:nth-child(3n+2){border-top-color:var(--c3)}
+.svc div:nth-child(3n){border-top-color:var(--c2)}
+.svc h3{font-size:20px;margin-bottom:6px}
+.svc p{margin:0;color:var(--mute);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chips button{font:inherit;font-weight:500;background:transparent;color:var(--ink);border:2px solid var(--line);border-radius:999px;padding:6px 16px;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:18px}
+.work{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;display:block}
+.work[hidden]{display:none}
+.thumb{aspect-ratio:9/12;display:flex;align-items:flex-end;padding:14px;color:#fff;font:800 22px/1.1 "Bricolage Grotesque",sans-serif}
+.work .t{padding:12px 14px}
+.work strong{display:block}
+.work span{color:var(--mute);font-size:14px}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;counter-reset:s}
+.steps li{counter-increment:s;border-left:4px solid var(--hot);padding:2px 0 2px 14px}
+.steps li::before{content:counter(s);font:800 28px "Bricolage Grotesque",sans-serif;color:var(--hot);display:block}
+.steps b{display:block}
+.steps span{color:var(--mute);font-size:15px}
+form{display:grid;gap:12px;max-width:520px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+label{font-weight:500;display:grid;gap:4px}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:10px;padding:10px 12px;width:100%}
+textarea{min-height:96px;resize:vertical}
+.contact{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.contact a,.contact button{border:2px solid var(--ink);border-radius:999px;padding:10px 20px;text-decoration:none;font:inherit;font-weight:500;background:transparent;color:inherit;cursor:pointer;user-select:text}
+.contact a:hover,.contact button:hover{background:var(--ink);color:var(--bg)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.pl{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 16px 14px}
+.pl.p{border-top:5px solid var(--hot)}
+.pl.v{border-top:5px solid var(--c1)}
+.pl h3{font-size:22px;padding:12px 0 6px}
+.pi{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.pi b{display:block}
+.pi span,.combo span{color:var(--mute);font-size:14px}
+.pr{font:800 22px "Bricolage Grotesque",sans-serif;white-space:nowrap}
+.sh{font-size:24px;margin:32px 0 14px}
+.combo{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.combo>div{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--c2);border-radius:12px;padding:12px 14px}
+.perks{display:flex;flex-wrap:wrap;gap:6px 22px;list-style:none;padding:0;margin:20px 0 0;color:var(--mute)}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:5;background:var(--hot);color:#0F2A3A;font-weight:500;padding:12px 20px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+footer{padding:30px 0 40px;color:var(--mute);font-size:14px;border-top:1px solid var(--line);margin-top:30px}
+footer p{margin:0 0 8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><b>K S EDITZZ</b><nav><a href="#services">Services</a><a href="#prices">Prices</a><a href="#work">Styles</a><a href="#order">Order</a><a href="#contact">Contact</a></nav></header>
+
+<div class="hero">
+<h1>Every edit has its own story.</h1>
+<p>Photo and video editing, reels, posters and collages at affordable prices. Your memories, my creativity.</p>
+<a class="btn" href="#order">Place your order</a><a class="btn alt" href="https://www.instagram.com/k__s___editzz_" target="_blank" rel="noopener">Follow @k__s___editzz_</a>
+<div class="tl" aria-hidden="true">
+<div class="row"><i style="flex:3;background:var(--c1)"></i><i style="flex:2;background:var(--c3)"></i><i style="flex:4;background:var(--c2)"></i><i style="flex:2;background:var(--c1)"></i></div>
+<div class="row"><i style="flex:2;background:var(--c2)"></i><i style="flex:5;background:var(--c1)"></i><i style="flex:3;background:var(--c3)"></i></div>
+<div class="row"><i style="flex:6;background:var(--c3);opacity:.7"></i><i style="flex:4;background:var(--c2);opacity:.7"></i></div>
+<div class="play"></div>
+</div>
+</div>
+
+<section id="services">
+<h2>What we make</h2>
+<p class="sub">Send us your photos and videos. We turn them into something people want to share.</p>
+<div class="svc">
+<div><h3>Photo editing</h3><p>Colour, retouch, background change and clean-up.</p></div>
+<div><h3>Video editing</h3><p>Promos, events and personal videos with smooth cuts.</p></div>
+<div><h3>Creative reels</h3><p>Beat-synced reels with captions and trending Tamil audio.</p></div>
+<div><h3>Poster design</h3><p>Birthday, shop, event and festival posters.</p></div>
+<div><h3>Collages</h3><p>Photo collages for gifts, anniversaries and memories.</p></div>
+</div>
+</section>
+
+<section id="prices">
+<h2>Price list</h2>
+<p class="sub">Creative, stylish and professional. DM now to place your order.</p>
+<div class="two">
+<div class="pl p"><h3>Photo editing</h3>
+<div class="pi"><div><b>Background remove</b><span>Remove background only</span></div><div class="pr">₹10</div></div>
+<div class="pi"><div><b>Normal photo edit</b><span>Colour correction, light adjust</span></div><div class="pr">₹20</div></div>
+<div class="pi"><div><b>Colour grading</b><span>Colour tone and mood</span></div><div class="pr">₹30</div></div>
+<div class="pi"><div><b>Background change</b><span>Remove and change background</span></div><div class="pr">₹20</div></div>
+<div class="pi"><div><b>Cinematic photo edit</b><span>Stylish effects, colour grading</span></div><div class="pr">₹60</div></div>
+<div class="pi"><div><b>Birthday poster</b><span>Name, text, creative design</span></div><div class="pr">₹40</div></div>
+<div class="pi"><div><b>Birthday collage</b><span>Multiple photos, frames, design</span></div><div class="pr">₹50</div></div>
+</div>
+<div class="pl v"><h3>Video editing</h3>
+<div class="pi"><div><b>Simple reel (15-30 sec)</b><span>Cut, music, transitions, text</span></div><div class="pr">₹100</div></div>
+<div class="pi"><div><b>Stylish reel</b><span>Transitions, effects, text, filters</span></div><div class="pr">₹130</div></div>
+<div class="pi"><div><b>Cinematic reel</b><span>Beat sync, effects, colour grading</span></div><div class="pr">₹150</div></div>
+<div class="pi"><div><b>Birthday video</b><span>Photos, music, effects, text</span></div><div class="pr">₹140</div></div>
+</div>
+</div>
+
+<h3 class="sh">More services at low prices</h3>
+<div class="two">
+<div class="pl"><h3>PPT design</h3><p class="sub" style="margin:0 0 6px">Professional slides, animations, custom designs</p><div class="pr">₹100 onwards</div></div>
+<div class="pl"><h3>Visiting card design</h3><p class="sub" style="margin:0 0 6px">Unique and creative, double side design, print ready files</p><div class="pr">₹50 onwards</div></div>
+</div>
+
+<h3 class="sh">Combo offers</h3>
+<div class="combo">
+<div><span>3 photo edits</span><div class="pr">₹50</div></div>
+<div><span>5 photo edits</span><div class="pr">₹80</div></div>
+<div><span>Photo + reel combo</span><div class="pr">₹110</div></div>
+<div><span>3 simple reels</span><div class="pr">₹270</div></div>
+<div><span>5 simple reels</span><div class="pr">₹450</div></div>
+</div>
+
+<ul class="perks">
+<li>HD quality exports</li><li>Fast and on-time delivery</li><li>Unlimited creativity</li><li>2 free minor revisions</li><li>100% customer satisfaction</li><li>Safe and secure payment</li>
+</ul>
+<h3 class="sh">Let’s make your memories beautiful.</h3>
+<ul class="perks">
+<li>Creative and unique edits</li><li>Affordable prices</li><li>Quick response</li><li>Revisions until you’re happy</li>
+</ul>
+</section>
+
+<section id="work">
+<h2>Pick a style</h2>
+<p class="sub">Real work samples are coming soon. Tap a style to order it on WhatsApp.</p>
+<div class="chips" role="group" aria-label="Filter work">
+<button type="button" data-f="all" aria-pressed="true">All</button>
+<button type="button" data-f="photo" aria-pressed="false">Photo</button>
+<button type="button" data-f="video" aria-pressed="false">Video</button>
+<button type="button" data-f="reel" aria-pressed="false">Reels</button>
+<button type="button" data-f="poster" aria-pressed="false">Posters</button>
+<button type="button" data-f="collage" aria-pressed="false">Collages</button>
+</div>
+<div class="grid">
+<a class="work" data-c="photo" href="https://wa.me/919095992221?text=Hi%20K%20S%20EDITZZ%2C%20I%20want%20to%20order%3A%20Photo%20editing." target="_blank" rel="noopener"><div class="thumb" style="background:linear-gradient(160deg,#6C7BFF,#2E3A9E)">Photo edit</div><div class="t"><strong>Photo editing</strong><span>From ₹10. Tap to order</span></div></a>
+<a class="work" data-c="reel" href="https://wa.me/919095992221?text=Hi%20K%20S%20EDITZZ%2C%20I%20want%20to%20order%3A%20Creative%20reel." target="_blank" rel="noopener"><div class="thumb" style="background:linear-gradient(160deg,#2FB898,#12665A)">Reel</div><div class="t"><strong>Creative reels</strong><span>From ₹100. Tap to order</span></div></a>
+<a class="work" data-c="poster" href="https://wa.me/919095992221?text=Hi%20K%20S%20EDITZZ%2C%20I%20want%20to%20order%3A%20Poster%20design." target="_blank" rel="noopener"><div class="thumb" style="background:linear-gradient(160deg,#FFB400,#C2630A)">Poster</div><div class="t"><strong>Posters</strong><span>From ₹40. Tap to order</span></div></a>
+<a class="work" data-c="collage" href="https://wa.me/919095992221?text=Hi%20K%20S%20EDITZZ%2C%20I%20want%20to%20order%3A%20Collage." target="_blank" rel="noopener"><div class="thumb" style="background:linear-gradient(160deg,#C25BD6,#6B2A86)">Collage</div><div class="t"><strong>Collages</strong><span>From ₹50. Tap to order</span></div></a>
+<a class="work" data-c="video" href="https://wa.me/919095992221?text=Hi%20K%20S%20EDITZZ%2C%20I%20want%20to%20order%3A%20Video%20editing." target="_blank" rel="noopener"><div class="thumb" style="background:linear-gradient(160deg,#3FA7E0,#1B5F8A)">Video</div><div class="t"><strong>Video editing</strong><span>From ₹100. Tap to order</span></div></a>
+</div>
+</section>
+
+<section id="how">
+<h2>How to order</h2>
+<ol class="steps">
+<li><b>Send your files</b><span>Share photos or videos on WhatsApp or Instagram DM.</span></li>
+<li><b>Tell us the idea</b><span>Style, song, size and the date you need it.</span></li>
+<li><b>Confirm the price</b><span>Pick from our price list. Simple and affordable.</span></li>
+<li><b>Receive your edit</b><span>Final file delivered, ready to post.</span></li>
+</ol>
+</section>
+
+<section id="order">
+<h2>Place your order</h2>
+<p class="sub">Fill this in and it opens WhatsApp with your message ready to send.</p>
+<form id="of" onsubmit="return false">
+<label>Your name<input id="nm" type="text" autocomplete="name" placeholder="Name"></label>
+<label>What do you need?<select id="sv"><optgroup label="Photo editing"><option>Background remove ₹10</option><option>Normal photo edit ₹20</option><option>Colour grading ₹30</option><option>Background change ₹20</option><option>Cinematic photo edit ₹60</option><option>Birthday poster ₹40</option><option>Birthday collage ₹50</option></optgroup><optgroup label="Video editing"><option>Simple reel ₹100</option><option>Stylish reel ₹130</option><option>Cinematic reel ₹150</option><option>Birthday video ₹140</option></optgroup><optgroup label="More services"><option>PPT design from ₹100</option><option>Visiting card design from ₹50</option></optgroup><optgroup label="Combo offers"><option>3 photo edits ₹50</option><option>5 photo edits ₹80</option><option>Photo + reel combo ₹110</option><option>3 simple reels ₹270</option><option>5 simple reels ₹450</option></optgroup><option>Something else</option></select></label>
+<label>Details<textarea id="dt" placeholder="Idea, song, size, date needed"></textarea></label>
+<a class="btn" id="go" href="https://wa.me/919095992221" target="_blank" rel="noopener">Send order on WhatsApp</a>
+</form>
+</section>
+
+<section id="contact">
+<h2>Talk to us</h2>
+<p class="sub">DM for orders and enquiries.</p>
+<div class="contact">
+<a href="https://wa.me/919095992221" target="_blank" rel="noopener">WhatsApp</a>
+<a href="tel:+919095992221">Call 9095992221</a>
+<a href="https://www.instagram.com/k__s___editzz_" target="_blank" rel="noopener">Instagram @k__s___editzz_</a>
+<button type="button" id="em" aria-label="Copy email address">kseditzz.creative333@gmail.com</button>
+</div>
+</section>
+
+<footer>
+<p>Run by M. Kalaiselvan. Personal page: <a href="https://www.instagram.com/itz_me___kalai_" target="_blank" rel="noopener">@itz_me___kalai_</a></p>
+<p>#KSEditzz #CreativeStudio #PhotoEditing #VideoEditing #ReelsEditing #PosterDesign #CreativeEdits #TamilEditors</p>
+<p>Affordable prices | Best quality | Your satisfaction is my success.</p>
+<p>© 2026 K S EDITZZ Creative Studio</p>
+</footer>
+<a class="fab" href="https://wa.me/919095992221?text=Hi%20K%20S%20EDITZZ%2C%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener">Order on WhatsApp</a>
+</div>
+<script>
+(function(){
+var chips=document.querySelectorAll('.chips button'),cards=document.querySelectorAll('.work');
+chips.forEach(function(b){b.addEventListener('click',function(){
+chips.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+var f=b.getAttribute('data-f');
+cards.forEach(function(c){c.hidden=!(f==='all'||(' '+c.getAttribute('data-c')+' ').indexOf(' '+f+' ')>-1)});
+})});
+var nm=document.getElementById('nm'),sv=document.getElementById('sv'),dt=document.getElementById('dt'),go=document.getElementById('go');
+function upd(){var m='Hi K S EDITZZ, I want to order: '+sv.value+'.\nName: '+(nm.value||'-')+'\nDetails: '+(dt.value||'-');go.href='https://wa.me/919095992221?text='+encodeURIComponent(m)}
+[nm,sv,dt].forEach(function(e){e.addEventListener('input',upd)});upd();
+var b=document.getElementById('em'),t='kseditzz.creative333@gmail.com';
+b.addEventListener('click',function(){try{navigator.clipboard.writeText(t).then(function(){b.textContent='Email copied';setTimeout(function(){b.textContent=t},1800)},function(){})}catch(e){}});
+})();
+</script>
+</body>
+</html>
